@@ -3,10 +3,19 @@ var builder = DistributedApplication.CreateBuilder(args);
 #pragma warning disable ASPIRECERTIFICATES001
 var keycloak = builder.AddKeycloak("keycloak", 6001)
     .WithDataVolume("keycloak-data")
-    .WithoutHttpsCertificate()
-    .WithEnvironment("KC_HTTP_ENABLED", "true")
-    .WithEnvironment("KC_HTTPS_ENABLED", "false")
-    .WithEnvironment("KC_HOSTNAME_STRICT", "false");
+    .WithoutHttpsCertificate();
 #pragma warning restore ASPIRECERTIFICATES001
+
+var postgres = builder.AddPostgres("postgress", port: 5432)
+    .WithDataVolume("postgres-data")
+    .WithPgAdmin();
+
+var questionDb = postgres.AddDatabase("questionDb");
+
+var questionService = builder.AddProject<Projects.QuestionService>("question-svc")
+    .WithReference(keycloak)
+    .WithReference(questionDb)
+    .WaitFor(keycloak)
+    .WaitFor(questionDb);
 
 builder.Build().Run();
