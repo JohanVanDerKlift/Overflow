@@ -8,6 +8,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "services", "services", "{C9
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "QuestionService", "QuestionService\QuestionService.csproj", "{509B05A1-1816-4570-982E-4DDEF4A11AE7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SearchService", "SearchService\SearchService.csproj", "{3BD3227A-B185-4743-BB80-C6858C172661}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -26,8 +28,13 @@ Global
 		{509B05A1-1816-4570-982E-4DDEF4A11AE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{509B05A1-1816-4570-982E-4DDEF4A11AE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{509B05A1-1816-4570-982E-4DDEF4A11AE7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BD3227A-B185-4743-BB80-C6858C172661}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BD3227A-B185-4743-BB80-C6858C172661}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BD3227A-B185-4743-BB80-C6858C172661}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BD3227A-B185-4743-BB80-C6858C172661}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{509B05A1-1816-4570-982E-4DDEF4A11AE7} = {C9F1232B-DA52-487E-B35F-828AD5BA6C8A}
+		{3BD3227A-B185-4743-BB80-C6858C172661} = {C9F1232B-DA52-487E-B35F-828AD5BA6C8A}
 	EndGlobalSection
 EndGlobal
