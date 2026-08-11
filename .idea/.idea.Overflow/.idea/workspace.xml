@@ -16,12 +16,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="570440ff-73d4-44e9-abb8-c56626689b87" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/SearchService/Data/SearchInitializer.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/SearchService/Models/SearchQuestion.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Contract/QuestionCreated.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Contract/QuestionDeleted.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Contract/QuestionUpdated.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/QuestionService/Services/TagService.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SearchService/MessageHandlers/QuestionCreatedHandler.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SearchService/MessageHandlers/QuestionDeletedHandler.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/SearchService/MessageHandlers/QuestionUpdatedHandler.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Overflow/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Overflow/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Overflow.AppHost/AppHost.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Overflow.AppHost/AppHost.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Overflow.AppHost/Overflow.AppHost.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Overflow.AppHost/Overflow.AppHost.csproj" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Overflow.sln" beforeDir="false" afterPath="$PROJECT_DIR$/Overflow.sln" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/QuestionService/Controllers/QuestionsController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/QuestionService/Controllers/QuestionsController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/QuestionService/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/QuestionService/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/QuestionService/QuestionService.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/QuestionService/QuestionService.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SearchService/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/SearchService/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SearchService/SearchService.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/SearchService/SearchService.csproj" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,7 +40,7 @@
     <option name="firstShow" value="false" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="7" />
+    <option name="cachedIndexableFilesCount" value="2" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -51,14 +59,22 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/SourcesCache/99c32020cb38b51da0122b84a8dfd54f5d1bbd6ac327af1dd4da89595c27cd/String.Manipulation.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Contract/QuestionCreated.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Contract/QuestionDeleted.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Contract/QuestionUpdated.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/Controllers/QuestionsController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/Controllers/TagsController.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/DTOs/CreateQuestionDto.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/Data/QuestionDbContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/Models/Question.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/Models/Tag.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/QuestionService/Services/TagService.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/QuestionService/Validators/TagListValidator.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/SearchService/Data/SearchInitializer.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/SearchService/MessageHandlers/QuestionCreatedHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/SearchService/MessageHandlers/QuestionDeletedHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/SearchService/MessageHandlers/QuestionUpdatedHandler.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/SearchService/Models/SearchQuestion.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
@@ -68,61 +84,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.9867239132781782E-78" />
-      <entry key="MS500" value="2.881558925867297E-16" />
-      <entry key="S2" value="1.312322986765342E-4" />
-      <entry key="S5" value="0.03226041766824323" />
-      <entry key="S10" value="0.27615792445588994" />
-      <entry key="S30" value="2.4151514392359403" />
-      <entry key="S60" value="4.984718597344524" />
-      <entry key="M2" value="7.437187949763953" />
-      <entry key="M5" value="14.20721790477599" />
-      <entry key="M10" value="29.59648600086471" />
-      <entry key="M15" value="41.51192299951045" />
-      <entry key="M30" value="63.25863605204004" />
-      <entry key="H1" value="117.2197462605226" />
-      <entry key="H2" value="268.7641471700552" />
-      <entry key="H4" value="493.79745293416704" />
-      <entry key="D1" value="906.2256171766535" />
-      <entry key="W1" value="1015.2915132390732" />
+      <entry key="MS100" value="1.0633724674868767" />
+      <entry key="MS500" value="1.575945760518462" />
+      <entry key="S2" value="1.9084717917383371" />
+      <entry key="S5" value="2.2147094606145377" />
+      <entry key="S10" value="2.490852991099889" />
+      <entry key="S30" value="2.796820690260021" />
+      <entry key="S60" value="3.157231343431863" />
+      <entry key="M2" value="5.7616891814130815" />
+      <entry key="M5" value="18.95182066780213" />
+      <entry key="M10" value="45.06430264456149" />
+      <entry key="M15" value="67.02136655637523" />
+      <entry key="M30" value="109.58452675977048" />
+      <entry key="H1" value="169.91718490432638" />
+      <entry key="H2" value="299.8227229680679" />
+      <entry key="H4" value="540.2550752690481" />
+      <entry key="D1" value="1133.3486918523238" />
+      <entry key="W1" value="1318.4259462488415" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0000000000000002" />
-      <entry key="MS500" value="1.0007266350796844" />
-      <entry key="S2" value="1.2202927158595989" />
-      <entry key="S5" value="1.86189358681896" />
-      <entry key="S10" value="2.605474146618639" />
-      <entry key="S30" value="4.4149459640322775" />
-      <entry key="S60" value="5.685508410250659" />
-      <entry key="M2" value="6.709783317063084" />
-      <entry key="M5" value="9.436444483478034" />
-      <entry key="M10" value="14.893929599678211" />
-      <entry key="M15" value="18.821622372534403" />
-      <entry key="M30" value="25.382027620529698" />
-      <entry key="H1" value="38.60588240194472" />
-      <entry key="H2" value="77.48049658671671" />
-      <entry key="H4" value="140.43436502067829" />
-      <entry key="D1" value="263.49722200226756" />
-      <entry key="W1" value="296.9322956847157" />
+      <entry key="MS100" value="7.783882825114436E-21" />
+      <entry key="MS500" value="9.511286372808829E-5" />
+      <entry key="S2" value="0.09875516398292211" />
+      <entry key="S5" value="0.39611740546248464" />
+      <entry key="S10" value="0.6293785867634846" />
+      <entry key="S30" value="0.8574419575518452" />
+      <entry key="S60" value="0.975823941184468" />
+      <entry key="M2" value="1.5936506376908262" />
+      <entry key="M5" value="6.623219727569507" />
+      <entry key="M10" value="18.95525855173939" />
+      <entry key="M15" value="29.445882399618366" />
+      <entry key="M30" value="49.16815651747677" />
+      <entry key="H1" value="73.23944302584901" />
+      <entry key="H2" value="114.94406086745582" />
+      <entry key="H4" value="186.48782733430755" />
+      <entry key="D1" value="364.2592537503638" />
+      <entry key="W1" value="420.4688414917736" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.0770941132436044E-6" />
-      <entry key="MS500" value="0.07911477449683547" />
-      <entry key="S2" value="0.649179555308938" />
-      <entry key="S5" value="1.4386938086551602" />
-      <entry key="S10" value="2.4871232807025865" />
-      <entry key="S30" value="6.505948986865145" />
-      <entry key="S60" value="10.431618080680026" />
-      <entry key="M2" value="13.996500732137312" />
-      <entry key="M5" value="23.552766185998397" />
-      <entry key="M10" value="44.41271254323029" />
-      <entry key="M15" value="60.265633038501704" />
-      <entry key="M30" value="88.59319988510477" />
-      <entry key="H1" value="155.79023164409315" />
-      <entry key="H2" value="346.2113200380328" />
-      <entry key="H4" value="634.2028608285198" />
-      <entry key="D1" value="1169.7140348012827" />
-      <entry key="W1" value="1312.2223963476285" />
+      <entry key="MS100" value="0.07641528189773121" />
+      <entry key="MS500" value="0.6462802181790022" />
+      <entry key="S2" value="1.4102405667741214" />
+      <entry key="S5" value="2.140975212156085" />
+      <entry key="S10" value="2.7671245904541646" />
+      <entry key="S30" value="3.489739287811449" />
+      <entry key="S60" value="4.040230169518383" />
+      <entry key="M2" value="7.29194694455852" />
+      <entry key="M5" value="25.510791815718367" />
+      <entry key="M10" value="63.94460252401835" />
+      <entry key="M15" value="96.39240869046758" />
+      <entry key="M30" value="158.6904108355075" />
+      <entry key="H1" value="243.1079250282418" />
+      <entry key="H2" value="414.7256978107415" />
+      <entry key="H4" value="726.708010364041" />
+      <entry key="D1" value="1497.5962703102111" />
+      <entry key="W1" value="1738.8928561421287" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -231,6 +247,10 @@
       <workItem from="1786033865839" duration="6273000" />
       <workItem from="1786044207910" duration="56000" />
       <workItem from="1786181102605" duration="6709000" />
+      <workItem from="1786277841418" duration="52000" />
+      <workItem from="1786376345219" duration="6174000" />
+      <workItem from="1786460993150" duration="1015000" />
+      <workItem from="1786462963806" duration="1457000" />
     </task>
     <task id="LOCAL-00001" summary="End of section 2">
       <option name="closed" value="true" />
@@ -248,7 +268,15 @@
       <option name="project" value="LOCAL" />
       <updated>1786044251991</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Middle of section 4">
+      <option name="closed" value="true" />
+      <created>1786277881281</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1786277881281</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -283,7 +311,8 @@
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="End of section 2" />
     <MESSAGE value="End of section 3" />
-    <option name="LAST_COMMIT_MESSAGE" value="End of section 3" />
+    <MESSAGE value="Middle of section 4" />
+    <option name="LAST_COMMIT_MESSAGE" value="Middle of section 4" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
